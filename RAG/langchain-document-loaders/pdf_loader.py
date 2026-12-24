@@ -1,6 +1,6 @@
 from langchain_community.document_loaders import PyPDFLoader
 
-loader = PyPDFLoader('langchain-document-loaders/dl-curriculum.pdf')
+loader = PyPDFLoader('RAG/langchain-document-loaders/dl-curriculum.pdf')
 
 docs = loader.load()
 
